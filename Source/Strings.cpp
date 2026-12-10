@@ -1,0 +1,77 @@
+// FH Voice Changer: Wörterbuch Englisch/Deutsch (Schlüssel, Englisch, Deutsch). Anleitung: PB Kit\I18N.md.
+#include "PbI18n.h"
+
+const pb::i18n::Table& pb::i18n::pluginStrings()
+{
+    static const Table table {
+        { "param.pitch",      "Pitch",      "Tonhöhe" },
+        { "param.formant",    "Formant",    "Formant" },
+        { "param.mode",       "Mode",       "Modus" },
+        { "param.character",  "Character",  "Character" },
+        { "param.mix",        "Mix",        "Mix" },
+        { "param.output",     "Output",     "Ausgang" },
+
+        { "choice.mode.clean",    "Clean",     "Clean" },
+        { "choice.mode.robot",    "Robot",     "Roboter" },
+        { "choice.mode.monster",  "Monster",   "Monster" },
+        { "choice.mode.chipmunk", "Chipmunk",  "Chipmunk" },
+        { "choice.mode.gender",   "Gender",    "Gender" },
+        { "choice.mode.radio",    "Radio",     "Funk" },
+        { "choice.mode.alien",    "Alien",     "Alien" },
+
+        // Oberfläche (Handoff Voice FX)
+        { "ui.pad",          "Morph pad",          "Morph-Feld" },
+        { "ui.higher",       "Higher",             "Höher" },
+        { "ui.lower",        "Lower",              "Tiefer" },
+        { "ui.bigger",       "Bigger body",        "Größerer Körper" },
+        { "ui.smaller",      "Smaller body",       "Kleinerer Körper" },
+        { "ui.cTL",          "high + big body",    "hoch + großer Körper" },
+        { "ui.cTR",          "chipmunk",           "Chipmunk" },
+        { "ui.cBL",          "monster",            "Monster" },
+        { "ui.cBR",          "low + small body",   "tief + kleiner Körper" },
+        { "ui.controls",     "Controls",           "Regler" },
+        { "ui.yours",        "Your voice",         "Deine Stimme" },
+        { "ui.becomes",      "Becomes",            "Wird zu" },
+        { "ui.hint",         "Drag the dot · Shift = free · double-click = reset", "Punkt ziehen · Shift = frei · Doppelklick = zurück" },
+        { "desc.clean.1",    "Only pitch and",     "Nur Tonhöhe und" },
+        { "desc.clean.2",    "formant.",           "Formant." },
+        { "desc.clean.3",    "Character has",      "Character wirkt" },
+        { "desc.clean.4",    "no effect here.",    "hier nicht." },
+        { "desc.robot.1",    "Monotone voice",     "Monotone Stimme" },
+        { "desc.robot.2",    "and ring mod.",      "und Ringmod." },
+        { "desc.monster.1",  "Sub octave, drive",  "Sub-Oktave, Drive" },
+        { "desc.monster.2",  "and more bass.",     "und mehr Bass." },
+        { "desc.chipmunk.1", "Adds highs and a",   "Mehr Höhen und ein" },
+        { "desc.chipmunk.2", "fast flutter.",      "schnelles Flattern." },
+        { "desc.gender.1",   "Tone follows the",   "Klang folgt der" },
+        { "desc.gender.2",   "formant direction.", "Formant-Richtung." },
+        { "desc.radio.1",    "Phone band, grit",   "Telefonband, Grit" },
+        { "desc.radio.2",    "and crackle.",       "und Knistern." },
+        { "desc.alien.1",    "Wobble, high ring",  "Wobble, hoher" },
+        { "desc.alien.2",    "mod, stereo comb.",  "Ringmod, Kamm." },
+        { "desc.char.1",     "Character sets",     "Character regelt" },
+        { "desc.char.2",     "how strongly.",      "die Stärke." },
+        { "route.voice",     "Voice",              "Stimme" },
+        { "route.midi",      "MIDI",               "MIDI" },
+        { "route.sc",        "Sidechain",          "Sidechain" },
+        { "inout",           "In · Out",           "Ein · Aus" },
+
+        { "tip.pitch",      "Pitch in semitones (the robot sings C3 plus this)", "Tonhöhe in Halbtönen (der Roboter singt C3 plus diesen Wert)" },
+        { "tip.formant",    "Voice character: up = smaller, down = bigger",        "Stimmcharakter: hoch = kleiner, tief = größer" },
+        { "tip.character",  "How strongly the mode acts",                          "Wie stark der Modus wirkt" },
+
+        { "cat.creature",          "Creatures",        "Wesen" },
+        { "cat.human",             "Human",            "Menschlich" },
+        { "cat.device",            "Devices",          "Geräte" },
+        { "preset.robot",          "Robot",            "Roboter" },
+        { "preset.deepMonster",    "Deep Monster",     "Tiefes Monster" },
+        { "preset.chipmunk",       "Chipmunk",         "Streifenhörnchen" },
+        { "preset.alien",          "Alien",            "Alien" },
+        { "preset.femaleToMale",   "Female to Male",   "Weiblich zu männlich" },
+        { "preset.maleToFemale",   "Male to Female",   "Männlich zu weiblich" },
+        { "preset.giantKid",       "Giant Kid",        "Riesenkind" },
+        { "preset.walkieTalkie",   "Walkie-Talkie",    "Walkie-Talkie" },
+        { "preset.oldPhone",       "Old Phone",        "Altes Telefon" },
+    };
+    return table;
+}
